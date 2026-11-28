@@ -1,61 +1,142 @@
-
-body{
-    background-color:blanchedalmond;
-
-
+* {
+    box-sizing: border-box;
 }
-ul{
-    font-color:black;
+
+body {
+    background-color: blanchedalmond;
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    color: black;
     font-size: 20px;
-    font-family: inter;
+    font-family: Inter, sans-serif;
     display: flex;
     align-items: center;
     justify-content: space-evenly;
-    padding: 0 20px;
-    text-decoration: none;
-    decoration: none;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px 20px;
     list-style: none;
+    margin: 0;
 }
-    button{
-        background-color: black;
-        color: white;
-        border: none;
-        border-radius: 20px;
-        padding: 10px 20px;
-    }
-    
 
-    a{
-        text-decoration: none;
-        color: black;
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #8b7355;
+    transform: scale(1.05);
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #8b7355;
+}
+
+h1 {
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+    color: white;
+}
+
+h3 {
+    font-family: "Roboto", sans-serif;
+    font-size: 30px;
+    color: white;
+}
+
+span {
+    font-family: "Roboto", sans-serif;
+    font-size: 30px;
+    color: black;
+}
+
+p {
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    color: #1C1415;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    height: auto;
+    padding: 40px 20px;
+}
+
+.hero-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 15px;
     }
-   h1{
-     font-family: "Roboto", sans-serif;
-     font-size: 50px;
-     color: white;
-   }
-   h3{
-    font-family: "Roboto", sans-serif;
-       font-size: 30px;
-       color: white;
-   }
-   span{
-    font-family: "Roboto", sans-serif;
-       font-size: 30px;
-       color: black;
-   }
-    p{
-        font-family: "Roboto", sans-serif;
+
+    ul {
+        justify-content: center;
+        font-size: 18px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    span {
+        font-size: 24px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    span {
         font-size: 20px;
-        font-color: 1C1415;
-        bold: true;
-        gap: 5px;
-    }
-    .hero-section{
-        display: flex;
-        justify-content: space-around;
-        align-items: center;
-        height:auto;
     }
 
+    p {
+        font-size: 16px;
+    }
 
+    ul {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    button {
+        padding: 9px 16px;
+    }
+}
