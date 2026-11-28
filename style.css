@@ -1,61 +1,62 @@
-
-body{
-    background-color:blanchedalmond;
-
-
+.hero-section {
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px 20px;
 }
-ul{
-    font-color:black;
-    font-size: 20px;
-    font-family: inter;
-    display: flex;
-    align-items: center;
-    justify-content: space-evenly;
-    padding: 0 20px;
-    text-decoration: none;
-    decoration: none;
-    list-style: none;
+
+.hero-text {
+    max-width: 500px;
 }
-    button{
-        background-color: black;
-        color: white;
-        border: none;
-        border-radius: 20px;
-        padding: 10px 20px;
-    }
-    
 
-    a{
-        text-decoration: none;
-        color: black;
-    }
-   h1{
-     font-family: "Roboto", sans-serif;
-     font-size: 50px;
-     color: white;
-   }
-   h3{
-    font-family: "Roboto", sans-serif;
-       font-size: 30px;
-       color: white;
-   }
-   span{
-    font-family: "Roboto", sans-serif;
-       font-size: 30px;
-       color: black;
-   }
-    p{
-        font-family: "Roboto", sans-serif;
-        font-size: 20px;
-        font-color: 1C1415;
-        bold: true;
-        gap: 5px;
-    }
-    .hero-section{
-        display: flex;
-        justify-content: space-around;
-        align-items: center;
-        height:auto;
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+nav ul {
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+button {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #8b7355;
+    transform: scale(1.05);
+}
+
+a:hover {
+    color: #8b7355;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
     }
 
+    h1 {
+        font-size: 36px;
+    }
 
+    h3 {
+        font-size: 24px;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
